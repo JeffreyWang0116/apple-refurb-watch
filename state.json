@@ -1,13 +1,33 @@
 {
+ "FDH74TA/A": {
+  "name": "13 吋 MacBook Air Apple M5 晶片配備 10 核心 CPU 與 8 核心 GPU - 銀色 (整修品)",
+  "price": 36300,
+  "url": "https://www.apple.com/tw/shop/product/fdh74ta/a"
+ },
  "FDH84TA/A": {
   "name": "13 吋 MacBook Air Apple M5 晶片配備 10 核心 CPU 與 10 核心 GPU - 銀色 (整修品)",
   "price": 45400,
   "url": "https://www.apple.com/tw/shop/product/fdh84ta/a"
  },
+ "FDHA4TA/A": {
+  "name": "13 吋 MacBook Air Apple M5 晶片配備 10 核心 CPU 與 8 核心 GPU - 星光色 (整修品)",
+  "price": 36300,
+  "url": "https://www.apple.com/tw/shop/product/fdha4ta/a"
+ },
  "FDHC4TA/A": {
   "name": "13 吋 MacBook Air Apple M5 晶片配備 10 核心 CPU 與 10 核心 GPU - 星光色 (整修品)",
   "price": 45400,
   "url": "https://www.apple.com/tw/shop/product/fdhc4ta/a"
+ },
+ "FDHD4TA/A": {
+  "name": "13 吋 MacBook Air Apple M5 晶片配備 10 核心 CPU 與 10 核心 GPU - 星光色 (整修品)",
+  "price": 51300,
+  "url": "https://www.apple.com/tw/shop/product/fdhd4ta/a"
+ },
+ "FDHF4TA/A": {
+  "name": "13 吋 MacBook Air Apple M5 晶片配備 10 核心 CPU 與 10 核心 GPU - 午夜色 (整修品)",
+  "price": 45400,
+  "url": "https://www.apple.com/tw/shop/product/fdhf4ta/a"
  },
  "FDHH4TA/A": {
   "name": "13 吋 MacBook Air Apple M5 晶片配備 10 核心 CPU 與 8 核心 GPU - 天藍色 (整修品)",
@@ -18,6 +38,36 @@
   "name": "13 吋 MacBook Air Apple M5 晶片配備 10 核心 CPU 與 10 核心 GPU - 天藍色 (整修品)",
   "price": 45400,
   "url": "https://www.apple.com/tw/shop/product/fdhj4ta/a"
+ },
+ "FGE44TA/A": {
+  "name": "16 吋 MacBook Pro Apple M5 Pro 晶片配備 18 核心 CPU 與 20 核心 GPU - 銀色 (整修品)",
+  "price": 84900,
+  "url": "https://www.apple.com/tw/shop/product/fge44ta/a/16-吋-MacBook-Pro-Apple-M5-Pro-晶片配備-18-核心-CPU-與-20-核心-GPU-銀色-整修品"
+ },
+ "FGE64TA/A": {
+  "name": "16 吋 MacBook Pro Apple M5 Pro 晶片配備 18 核心 CPU 與 20 核心 GPU - 銀色 (整修品)",
+  "price": 102800,
+  "url": "https://www.apple.com/tw/shop/product/fge64ta/a/16-吋-MacBook-Pro-Apple-M5-Pro-晶片配備-18-核心-CPU-與-20-核心-GPU-銀色-整修品"
+ },
+ "FGE94TA/A": {
+  "name": "16 吋 MacBook Pro Apple M5 Max 晶片配備 18 核心 CPU 與 40 核心 GPU - 銀色 (整修品)",
+  "price": 144400,
+  "url": "https://www.apple.com/tw/shop/product/fge94ta/a/16-吋-MacBook-Pro-Apple-M5-Max-晶片配備-18-核心-CPU-與-40-核心-GPU-銀色-整修品"
+ },
+ "FGEA4TA/A": {
+  "name": "16 吋 MacBook Pro Apple M5 Pro 晶片配備 18 核心 CPU 與 20 核心 GPU - 太空黑色 (整修品)",
+  "price": 84900,
+  "url": "https://www.apple.com/tw/shop/product/fgea4ta/a/16-吋-MacBook-Pro-Apple-M5-Pro-晶片配備-18-核心-CPU-與-20-核心-GPU-太空黑色-整修品"
+ },
+ "FGEC4TA/A": {
+  "name": "16 吋 MacBook Pro Apple M5 Pro 晶片配備 18 核心 CPU 與 20 核心 GPU - 太空黑色 (整修品)",
+  "price": 102800,
+  "url": "https://www.apple.com/tw/shop/product/fgec4ta/a/16-吋-MacBook-Pro-Apple-M5-Pro-晶片配備-18-核心-CPU-與-20-核心-GPU-太空黑色-整修品"
+ },
+ "FGEE4TA/A": {
+  "name": "16 吋 MacBook Pro Apple M5 Max 晶片配備 18 核心 CPU 與 40 核心 GPU - 太空黑色 (整修品)",
+  "price": 144400,
+  "url": "https://www.apple.com/tw/shop/product/fgee4ta/a/16-吋-MacBook-Pro-Apple-M5-Max-晶片配備-18-核心-CPU-與-40-核心-GPU-太空黑色-整修品"
  },
  "FHFF4TA/A": {
   "name": "MacBook Neo Apple A18 Pro 晶片 - 靛青色 (整修品)",
@@ -38,6 +88,11 @@
   "name": "14 吋 MacBook Pro Apple M4 Max 晶片配備 14 核心 CPU 與 32 核心 GPU - 銀色 (整修品)",
   "price": 101300,
   "url": "https://www.apple.com/tw/shop/product/fx2g3ta/a/14-吋-MacBook-Pro-Apple-M4-Max-晶片配備-14-核心-CPU-與-32-核心-GPU-銀色-整修品"
+ },
+ "FX2H3TA/A": {
+  "name": "14 吋 MacBook Pro Apple M4 Pro 晶片配備 12 核心 CPU 與 16 核心 GPU - 太空黑色 (整修品)",
+  "price": 60400,
+  "url": "https://www.apple.com/tw/shop/product/fx2h3ta/a/14-吋-MacBook-Pro-Apple-M4-Pro-晶片配備-12-核心-CPU-與-16-核心-GPU-太空黑色-整修品"
  },
  "FX2J3TA/A": {
   "name": "14 吋 MacBook Pro Apple M4 Pro 晶片配備 14 核心 CPU 與 20 核心 GPU - 太空黑色 (整修品)",
@@ -89,11 +144,6 @@
   "price": 127100,
   "url": "https://www.apple.com/tw/shop/product/fx313ta/a/16-吋-MacBook-Pro-Apple-M4-Max-晶片配備-16-核心-CPU-與-40-核心-GPU-太空黑色-整修品"
  },
- "G15T2TA/A": {
-  "name": "13 吋 MacBook Air Apple M2 晶片配備 8 核心 CPU 與 10 核心 GPU - 太空灰色 (整修品)",
-  "price": 34600,
-  "url": "https://www.apple.com/tw/shop/product/g15t2ta/a/refurbished-13-inch-macbook-air-apple-m2-chip-with-8‑core-cpu-and-10‑core-gpu-space-gray"
- },
  "G1DF0TA/A": {
   "name": "15 吋 MacBook Air Apple M4 晶片配備 10 核心 CPU 與 10 核心 GPU - 星光色 (整修品)",
   "price": 48800,
@@ -119,6 +169,51 @@
   "price": 42900,
   "url": "https://www.apple.com/tw/shop/product/g1h80ta/a/13-吋-MacBook-Air-Apple-M4-晶片配備-10-核心-CPU-與-10-核心-GPU-天藍色-(整修品)"
  },
+ "G1L01TA/A": {
+  "name": "13 吋 MacBook Air Apple M5 晶片配備 10 核心 CPU 與 10 核心 GPU - 銀色 (整修品)",
+  "price": 45400,
+  "url": "https://www.apple.com/tw/shop/product/g1l01ta/a"
+ },
+ "G1L02TA/A": {
+  "name": "13 吋 MacBook Air Apple M5 晶片配備 10 核心 CPU 與 10 核心 GPU - 銀色 (整修品)",
+  "price": 51300,
+  "url": "https://www.apple.com/tw/shop/product/g1l02ta/a"
+ },
+ "G1L31TA/A": {
+  "name": "13 吋 MacBook Air Apple M5 晶片配備 10 核心 CPU 與 10 核心 GPU - 星光色 (整修品)",
+  "price": 45400,
+  "url": "https://www.apple.com/tw/shop/product/g1l31ta/a"
+ },
+ "G1L32TA/A": {
+  "name": "13 吋 MacBook Air Apple M5 晶片配備 10 核心 CPU 與 10 核心 GPU - 星光色 (整修品)",
+  "price": 51300,
+  "url": "https://www.apple.com/tw/shop/product/g1l32ta/a"
+ },
+ "G1L61TA/A": {
+  "name": "13 吋 MacBook Air Apple M5 晶片配備 10 核心 CPU 與 10 核心 GPU - 午夜色 (整修品)",
+  "price": 45400,
+  "url": "https://www.apple.com/tw/shop/product/g1l61ta/a"
+ },
+ "G1L62TA/A": {
+  "name": "13 吋 MacBook Air Apple M5 晶片配備 10 核心 CPU 與 10 核心 GPU - 午夜色 (整修品)",
+  "price": 51300,
+  "url": "https://www.apple.com/tw/shop/product/g1l62ta/a"
+ },
+ "G1L82TA/A": {
+  "name": "13 吋 MacBook Air Apple M5 晶片配備 10 核心 CPU 與 10 核心 GPU - 午夜色 (整修品)",
+  "price": 57300,
+  "url": "https://www.apple.com/tw/shop/product/g1l82ta/a"
+ },
+ "G1L90TA/A": {
+  "name": "13 吋 MacBook Air Apple M5 晶片配備 10 核心 CPU 與 10 核心 GPU - 天藍色 (整修品)",
+  "price": 39300,
+  "url": "https://www.apple.com/tw/shop/product/g1l90ta/a"
+ },
+ "G1L91TA/A": {
+  "name": "13 吋 MacBook Air Apple M5 晶片配備 10 核心 CPU 與 10 核心 GPU - 天藍色 (整修品)",
+  "price": 45400,
+  "url": "https://www.apple.com/tw/shop/product/g1l91ta/a"
+ },
  "G1LS0TA/A": {
   "name": "15 吋 MacBook Air Apple M5 晶片配備 10 核心 CPU 與 10 核心 GPU - 銀色 (整修品)",
   "price": 72200,
@@ -128,5 +223,15 @@
   "name": "14 吋 MacBook Pro Apple M5 Pro 晶片配備 18 核心 CPU 與 20 核心 GPU、奈米紋理顯示器 - 銀色 (整修品)",
   "price": 97900,
   "url": "https://www.apple.com/tw/shop/product/g1mj0ta/a/14-吋-MacBook-Pro-Apple-M5-Pro-晶片配備-18-核心-CPU-與-20-核心-GPU奈米紋理顯示器-銀色-整修品"
+ },
+ "G1N04TA/A": {
+  "name": "16 吋 MacBook Pro Apple M5 Pro 晶片配備 18 核心 CPU 與 20 核心 GPU - 太空黑色 (整修品)",
+  "price": 159300,
+  "url": "https://www.apple.com/tw/shop/product/g1n04ta/a/16-吋-MacBook-Pro-Apple-M5-Pro-晶片配備-18-核心-CPU-與-20-核心-GPU-太空黑色-整修品"
+ },
+ "G1N25TA/A": {
+  "name": "16 吋 MacBook Pro Apple M5 Max 晶片配備 18 核心 CPU 與 40 核心 GPU、奈米紋理顯示器 - 太空黑色 (整修品)",
+  "price": 190500,
+  "url": "https://www.apple.com/tw/shop/product/g1n25ta/a/16-吋-MacBook-Pro-Apple-M5-Max-晶片配備-18-核心-CPU-與-40-核心-GPU奈米紋理顯示器-太空黑色-整修品"
  }
 }
