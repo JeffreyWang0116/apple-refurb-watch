@@ -49,11 +49,6 @@
   "price": 51300,
   "url": "https://www.apple.com/tw/shop/product/fdhk4ta/a"
  },
- "FGDN4TA/A": {
-  "name": "14 吋 MacBook Pro Apple M5 Pro 晶片配備 15 核心 CPU 與 16 核心 GPU - 銀色 (整修品)",
-  "price": 72000,
-  "url": "https://www.apple.com/tw/shop/product/fgdn4ta/a/14-吋-MacBook-Pro-Apple-M5-Pro-晶片配備-15-核心-CPU-與-16-核心-GPU-銀色-整修品"
- },
  "FGDP4TA/A": {
   "name": "14 吋 MacBook Pro Apple M5 Pro 晶片配備 18 核心 CPU 與 20 核心 GPU - 銀色 (整修品)",
   "price": 93400,
@@ -264,11 +259,6 @@
   "price": 48800,
   "url": "https://www.apple.com/tw/shop/product/g1he0ta/a/15-吋-macbook-air-apple-m4-晶片配備-10-核心-cpu-與-10-核心-gpu-天藍色-(整修品)"
  },
- "G1L22TA/A": {
-  "name": "13 吋 MacBook Air Apple M5 晶片配備 10 核心 CPU 與 10 核心 GPU - 銀色 (整修品)",
-  "price": 57300,
-  "url": "https://www.apple.com/tw/shop/product/g1l22ta/a"
- },
  "G1L52TA/A": {
   "name": "13 吋 MacBook Air Apple M5 晶片配備 10 核心 CPU 與 10 核心 GPU - 星光色 (整修品)",
   "price": 57300,
@@ -329,11 +319,6 @@
   "price": 117700,
   "url": "https://www.apple.com/tw/shop/product/g1n01ta/a/16-吋-MacBook-Pro-Apple-M5-Pro-晶片配備-18-核心-CPU-與-20-核心-GPU-太空黑色-整修品"
  },
- "G1N02TA/A": {
-  "name": "16 吋 MacBook Pro Apple M5 Pro 晶片配備 18 核心 CPU 與 20 核心 GPU - 太空黑色 (整修品)",
-  "price": 114700,
-  "url": "https://www.apple.com/tw/shop/product/g1n02ta/a/16-吋-MacBook-Pro-Apple-M5-Pro-晶片配備-18-核心-CPU-與-20-核心-GPU-太空黑色-整修品"
- },
  "G1N27TA/A": {
   "name": "16 吋 MacBook Pro Apple M5 Max 晶片配備 18 核心 CPU 與 40 核心 GPU、奈米紋理顯示器 - 太空黑色 (整修品)",
   "price": 208400,
@@ -348,11 +333,6 @@
   "name": "16 吋 MacBook Pro Apple M5 Max 晶片配備 18 核心 CPU 與 40 核心 GPU - 太空黑色 (整修品)",
   "price": 203900,
   "url": "https://www.apple.com/tw/shop/product/g1n2eta/a/16-吋-MacBook-Pro-Apple-M5-Max-晶片配備-18-核心-CPU-與-40-核心-GPU-太空黑色-整修品"
- },
- "G1N2FTA/A": {
-  "name": "16 吋 MacBook Pro Apple M5 Max 晶片配備 18 核心 CPU 與 40 核心 GPU - 太空黑色 (整修品)",
-  "price": 233700,
-  "url": "https://www.apple.com/tw/shop/product/g1n2fta/a/16-吋-MacBook-Pro-Apple-M5-Max-晶片配備-18-核心-CPU-與-40-核心-GPU-太空黑色-整修品"
  },
  "G1N2GTA/A": {
   "name": "16 吋 MacBook Pro Apple M5 Max 晶片配備 18 核心 CPU 與 40 核心 GPU - 太空黑色 (整修品)",
